@@ -876,6 +876,47 @@
   var $ = function(s, c){ return (c||document).querySelector(s); };
   var $$ = function(s, c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
 
+  /* hash-free in-page navigation: smooth-scroll without ever
+     writing #about / #services / … into the address bar.
+     External, mailto and résumé links are untouched. */
+  function cleanUrl(){
+    if(window.location.hash){
+      try {
+        window.history.replaceState(null, "", window.location.pathname + window.location.search);
+      } catch(e){ /* sandboxed frame: scrolling still works, URL just stays */ }
+    }
+  }
+  function scrollToId(id, instant){
+    var target = null;
+    if(id){
+      try { target = document.getElementById(decodeURIComponent(id)); }
+      catch(e){ target = document.getElementById(id); }
+    }
+    if(target){
+      target.scrollIntoView({ behavior: (instant || reduced) ? "auto" : "smooth", block: "start" });
+      return true;
+    }
+    return false;
+  }
+  /* landed here via an old #section link? honour it, then scrub the hash */
+  if(window.location.hash.length > 1){
+    scrollToId(window.location.hash.slice(1), true);
+  }
+  cleanUrl();
+  document.addEventListener("click", function(e){
+    if(e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var link = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if(!link) return;
+    var href = link.getAttribute("href");
+    e.preventDefault();
+    if(href === "#"){
+      window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
+    } else {
+      scrollToId(href.slice(1));
+    }
+    cleanUrl();
+  });
+
   /* toast */
   var toastEl = $("#toast"), toastTimer;
   function toast(msg){
