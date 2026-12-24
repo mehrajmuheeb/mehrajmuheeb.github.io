@@ -522,7 +522,6 @@
   .plugin-card .spacer{flex:1}
   .status{display:inline-flex;align-items:center;gap:7px;font-family:"IBM Plex Mono";font-size:.76rem;font-weight:600;border:2px solid #16130e;border-radius:999px;padding:4px 12px;background:#fff;color:#16130e;width:fit-content}
   .status i{width:9px;height:9px;border-radius:50%;background:var(--green);border:1.5px solid #16130e}
-  .status.soon i{background:var(--yellow)}
   .plugin-icon{width:62px;height:62px;border-radius:18px;border:2.5px solid #16130e;box-shadow:4px 4px 0 #16130e;display:grid;place-items:center;flex:none}
   .plugin-icon svg{width:34px;height:34px}
   .card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
@@ -531,7 +530,6 @@
   .install-btn svg{width:16px;height:16px;flex:none}
   .install-btn:hover{transform:translate(-1px,-1px) rotate(-1deg);box-shadow:5px 5px 0 #16130e}
   .install-btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #16130e}
-  .install-btn.notify{background:#fffdf6}
   .work .install-btn{align-self:center}
   .page-hero{padding:54px 0 8px}
   .page-hero h1{font-size:clamp(2.6rem,6vw,4.6rem);margin:18px 0 16px}
@@ -866,7 +864,7 @@
     <div class="reveal" style="display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:52px">
       <div>
         <h3 style="font-size:1.9rem;font-weight:800">Things I've shipped myself</h3>
-        <p style="color:var(--ink2);margin-top:6px;max-width:34rem">Two Chrome extensions, designed and built solo — one live on the Web Store, one on its way.</p>
+        <p style="color:var(--ink2);margin-top:6px;max-width:34rem">Two Chrome extensions, designed and built solo — both live on the Chrome Web Store.</p>
       </div>
       <button class="btn small" type="button" data-view="works">All my work →</button>
     </div>
@@ -884,12 +882,12 @@
       <article class="plugin-card reveal" style="background:#ffe3b3">
         <div class="card-top">
           <span class="plugin-icon" style="background:#ff7a45"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h20v36l-10-8-10 8z" fill="#fff" stroke="#16130e" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="18" r="4" fill="#ff7a45" stroke="#16130e" stroke-width="2.6"/></svg></span>
-          <span class="status soon"><i></i>In Web Store review</span>
+          <span class="status"><i></i>Live · Chrome Web Store · v1.0.0</span>
         </div>
         <h4>LinkStash</h4>
         <p>Right-click any link, give it a title and a tag, and find it again in a private dashboard that follows you across your Chrome browsers. No account, no server.</p>
         <div class="spacer"></div>
-        <div class="card-actions"><a class="install-btn notify" href="mailto:mehrajmuheeb@gmail.com?subject=LinkStash%20—%20tell%20me%20when%20it%20launches" aria-label="LinkStash is in Chrome Web Store review — email me when it launches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 16v-5a6 6 0 1 0-12 0v5l-2 3h16z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg>Notify me</a><button class="try small-try" type="button" data-view="linkstash">Peek inside →</button></div>
+        <div class="card-actions"><a class="install-btn" href="https://chromewebstore.google.com/detail/opekachenejfgnlgpfpldpcbmadgccgn" target="_blank" rel="noopener" aria-label="Install LinkStash free from the Chrome Web Store (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M6.5 9.5L12 15l5.5-5.5"/><path d="M4 19h16"/></svg>Install free</a><button class="try small-try" type="button" data-view="linkstash">Peek inside →</button></div>
       </article>
     </div>
 
@@ -1075,7 +1073,7 @@
   <div class="wrap page-hero">
     <button class="back-link" type="button" data-view="home">← Back home</button>
     <h1 tabindex="-1" data-view-title>Work I've <span class="hl blue" style="display:inline-block;padding:0 .14em;border:3px solid #16130e;border-radius:.22em;box-shadow:5px 5px 0 #16130e;color:#16130e;background:var(--sky);transform:rotate(-1.6deg)">shipped,</span><br/>not just described.</h1>
-    <p class="lede">A healthcare platform built end to end, and two Chrome extensions I designed and built myself — Snip to PDF is live on the Web Store, LinkStash is in review. Tap any of them for the full story — screenshots, how it works, and the privacy fine print in plain English.</p>
+    <p class="lede">A healthcare platform built end to end, and two Chrome extensions I designed and built myself — both live on the Chrome Web Store. Tap any of them for the full story — screenshots, how it works, and the privacy fine print in plain English.</p>
 
     <div class="works-list">
       <article class="work featured">
@@ -1112,14 +1110,14 @@
       <article class="work stash-bg">
         <div class="no">02</div>
         <div>
-          <span class="status soon"><i></i>In Chrome Web Store review · Coming soon</span>
+          <span class="status"><i></i>Live on the Chrome Web Store · v1.0.0 · Free</span>
           <h3>LinkStash — Save &amp; Tag Links</h3>
           <p>Right-click a link, add a title and a tag, done. Your stash lives in a private dashboard and syncs across every Chrome browser you're signed into — no account, no backend, no tracking.</p>
-          <p class="role">My role: designer + developer, solo. Submitted to the Web Store; install link lands here the day it publishes.</p>
+          <p class="role">My role: designer + developer, solo. Published and maintained by me.</p>
           <div class="tags" style="margin-top:14px"><span>Chrome extension</span><span>chrome.storage.sync</span><span>PDF / Word / Markdown export</span><span>Zero backend</span></div>
         </div>
         <div style="display:flex;flex-direction:column;gap:12px">
-          <a class="install-btn notify" href="mailto:mehrajmuheeb@gmail.com?subject=LinkStash%20—%20tell%20me%20when%20it%20launches" aria-label="LinkStash is in Chrome Web Store review — email me when it launches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 16v-5a6 6 0 1 0-12 0v5l-2 3h16z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg>Notify me</a>
+          <a class="install-btn" href="https://chromewebstore.google.com/detail/opekachenejfgnlgpfpldpcbmadgccgn" target="_blank" rel="noopener" aria-label="Install LinkStash free from the Chrome Web Store (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M6.5 9.5L12 15l5.5-5.5"/><path d="M4 19h16"/></svg>Install free</a>
           <button class="try" type="button" data-view="linkstash">Peek inside →</button>
           <a class="try" href="https://mehrajmuheeb.github.io/linkstash/privacy.html" target="_blank" rel="noopener" style="background:#fff;color:#16130e;text-decoration:none;text-align:center">Privacy policy ↗</a>
         </div>
@@ -1214,8 +1212,8 @@
     </div>
 
     <div class="next-project">
-      <div><h3>Next up: LinkStash</h3><p style="color:var(--ink2);margin-top:6px">The other extension — save and tag links from the right-click menu. In Web Store review right now.</p></div>
-      <div class="card-actions"><a class="install-btn notify" href="mailto:mehrajmuheeb@gmail.com?subject=LinkStash%20—%20tell%20me%20when%20it%20launches" aria-label="LinkStash is in Chrome Web Store review — email me when it launches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 16v-5a6 6 0 1 0-12 0v5l-2 3h16z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg>Notify me</a><button class="btn small" type="button" data-view="linkstash">Peek inside →</button></div>
+      <div><h3>Next up: LinkStash</h3><p style="color:var(--ink2);margin-top:6px">The other extension — save and tag links from the right-click menu. Live on the Chrome Web Store.</p></div>
+      <div class="card-actions"><a class="install-btn" href="https://chromewebstore.google.com/detail/opekachenejfgnlgpfpldpcbmadgccgn" target="_blank" rel="noopener" aria-label="Install LinkStash free from the Chrome Web Store (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M6.5 9.5L12 15l5.5-5.5"/><path d="M4 19h16"/></svg>Install free</a><button class="btn small" type="button" data-view="linkstash">Peek inside →</button></div>
     </div>
     <div style="height:70px"></div>
   </div>
@@ -1227,15 +1225,15 @@
     <button class="back-link" type="button" data-view="works">← All work</button>
     <div class="detail-grid">
       <div>
-        <span class="status soon"><i></i>In Chrome Web Store review · Coming soon</span>
+        <span class="status"><i></i>Live on the Chrome Web Store · v1.0.0 · Free</span>
         <h1 tabindex="-1" data-view-title>LinkStash</h1>
         <p class="lede">Save &amp; tag links without leaving the page. <strong>Right-click any link, add a title and a tag</strong>, and it's stashed — findable later in a private dashboard that follows you across your Chrome browsers.</p>
         <p style="color:var(--ink2);margin-top:14px;max-width:34rem">Bookmarks are where links go to be forgotten. LinkStash is the opposite: one gesture to save, a tag to find it by, and exports when you want your collection out in the open.</p>
         <div class="hero-cta" style="align-items:center">
-          <a class="install-btn notify" href="mailto:mehrajmuheeb@gmail.com?subject=LinkStash%20—%20tell%20me%20when%20it%20launches" aria-label="LinkStash is in Chrome Web Store review — email me when it launches"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 16v-5a6 6 0 1 0-12 0v5l-2 3h16z"/><path d="M10 21a2.2 2.2 0 0 0 4 0"/></svg>Notify me</a>
+          <a class="install-btn" href="https://chromewebstore.google.com/detail/opekachenejfgnlgpfpldpcbmadgccgn" target="_blank" rel="noopener" aria-label="Install LinkStash free from the Chrome Web Store (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M6.5 9.5L12 15l5.5-5.5"/><path d="M4 19h16"/></svg>Install free</a>
           <a class="btn small" href="https://mehrajmuheeb.github.io/linkstash/privacy.html" target="_blank" rel="noopener">Privacy policy ↗</a>
         </div>
-        <div class="hero-proof"><span><b>Submitted</b> to the Chrome Web Store</span><span><b>No account</b> · no backend</span><span><b>Free</b></span></div>
+        <div class="hero-proof"><span><b>Live</b> on the Chrome Web Store · v1.0.0</span><span><b>No account</b> · no backend</span><span><b>Free</b></span></div>
       </div>
       <div class="stash-demo" aria-label="Interactive demo of the LinkStash dashboard">
         <p class="mono-note">LINKSTASH · PRIVATE DASHBOARD · DEMO</p>
@@ -1287,7 +1285,7 @@
     </div>
 
     <div class="next-project">
-      <div><h3>While LinkStash is in review…</h3><p style="color:var(--ink2);margin-top:6px">Snip to PDF is already live on the Chrome Web Store.</p></div>
+      <div><h3>Also shipped: Snip to PDF</h3><p style="color:var(--ink2);margin-top:6px">My other extension — snip anything on a page and compile it into one tidy PDF.</p></div>
       <div class="card-actions"><a class="install-btn" href="https://chromewebstore.google.com/detail/jjagjmobbalndbnjojnocnhkcmchifag" target="_blank" rel="noopener" aria-label="Install Snip to PDF free from the Chrome Web Store (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="M6.5 9.5L12 15l5.5-5.5"/><path d="M4 19h16"/></svg>Install free</a><button class="btn small" type="button" data-view="snip">See Snip to PDF →</button></div>
     </div>
     <div style="height:70px"></div>
